@@ -1,0 +1,7 @@
+{
+  "name": " Voice Control AI Robot",
+  "description": "A personal assistant application that you can control with your voice. It uses the Gemini Live API for real-time, two-way audio conversations, displays a live transcript, and can perform actions through function calling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
